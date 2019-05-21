@@ -8,8 +8,9 @@ Un excelente controlador de vista anidado para iOS
 ### Realimentación
 Si encuentra problemas durante el uso, comuníquese con: warpdrives.team@gmail.com o envíe [Issues] y le responderemos lo antes posible.
 
-Licencia
-El anidamiento está disponible bajo la licencia `Apache 2.0`. Vea el archivo de [LICENSE] para más información.
+### Licencia
+**Nesting** está disponible bajo la licencia `Apache 2.0`. Vea el archivo de [LICENSE] para más información.
+
 
 [Issues]:               https://github.com/warpdrives/Nesting/issues/new
 [LICENSE]:              https://github.com/warpdrives/Nesting/blob/master/LICENSE
