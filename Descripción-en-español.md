@@ -1,8 +1,8 @@
 Un excelente controlador de vista anidado para iOS
 
 ### Compatibilidad
-- iOS 9.0
-- Xcode 10.2
+- iOS 9.0 +
+- Xcode 10.2 +
 - Swift 5.0
 
 ### Realimentación
