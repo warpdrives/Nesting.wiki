@@ -1,4 +1,4 @@
-Un controller di visualizzazione nidificato eccellente per iOS
+Un eccellente controller di visualizzazione annidato non invasivo per iOS.
 
 #### Compatibilità
 - iOS 9.0 +
