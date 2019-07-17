@@ -1,4 +1,4 @@
-Un excelente controlador de vista anidado para iOS
+Un excelente controlador de vista anidada no invasiva para iOS
 
 ### Compatibilidad
 - iOS 9.0 +
