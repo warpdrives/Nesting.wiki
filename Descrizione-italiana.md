@@ -1,6 +1,6 @@
 Un eccellente controller di visualizzazione annidato non invasivo per iOS.
 
-### rendering
+### Rendering
 ![](https://github.com/warpdrives/Nesting/raw/master/Images/ScreenRecording.gif)
 
 ### Compatibilità
